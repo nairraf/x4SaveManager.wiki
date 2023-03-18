@@ -1,10 +1,15 @@
-# x4SaveManager Quick Start
-
 [Back to Documentation Contents](https://github.com/nairraf/x4SaveManager/wiki#contents)
+
+## Overview
+
+This quickstart will guide you through the process of downloading, installing, and a quick guide through what is needed for the first application start-up and first backup run so that x4SaveManager can manage all your X4 backups going forward.
+
+## Installation
 
 1. download the latest release from [Releases](https://github.com/nairraf/x4SaveManager/releases)
 2. Unzip into a folder anywhere on your computer
-3. Open the folder and double click on x4SaveManager.exe to run the application. You can pin to the taskbar or start menu to make it easy to launch x4SaveManager in the future.
+3. Open the folder where you extracted the contents of the zip file and double click on x4SaveManager.exe to run the application. 
+    - You can also pin to the taskbar or start menu (right click on x4SaveManager.exe and choose the appropriate pin option) to make it easy to launch x4SaveManager in the future.
 
 ## Main Window
 x4SaveManager will start up with default settings, attempting to auto-configure itself with a default backup location, and attempts to locate the X4 Foundations save file directory.
@@ -160,7 +165,7 @@ Once you select an appropriate slot to restore to, you will be presented with a 
 Selecting Yes will proceed with the restore, and it will overwrite that X4 save slot with the selected backup.
 
 ## X4 Save Slot to Backup Mapping
-Once you start taking backups, you may want to see which X4 save slots are associated with which backups. You may start asking this question when it comes time to restoing backups over X4 Save Slots.
+Once you start taking backups, you may want to see which X4 save slots are associated with which backups. You may start asking this question when it comes time to restoring backups over X4 Save Slots.
 
 Because the restore process is a desctructive process, meaning that it will overwrite an X4 Save Slot, you may want to double check to make sure that the save slot in question does have a corresponding backup.
 
