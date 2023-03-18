@@ -14,7 +14,7 @@ This quickstart will guide you through the process of downloading, installing, a
 ## Main Window
 x4SaveManager will start up with default settings, attempting to auto-configure itself with a default backup location, and attempts to locate the X4 Foundations save file directory.
 
-![Main Application Window](images/1_initial_window.png)
+![Main Application Window](v1/images/1_initial_window.png)
 
 *Notice that there is a special playthrough that already exists called "__RECYCLE BIN__". You can read more about this in the [Backup Management](BackupManagement.md) section*
 
