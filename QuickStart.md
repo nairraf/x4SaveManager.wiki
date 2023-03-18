@@ -18,7 +18,7 @@ Double check the settings by clicking on Edit -> Settings
 
 ![App Settings](images/2_app_settings.png)
 
-    At a minimum you should confirm that the X4 Save Path is correct. If it isn't, click on the "Browse" button to browse to the folder containing the X4 Foundations save files.
+- At a minimum you should confirm that the X4 Save Path is correct. If it isn't, click on the "Browse" button to browse to the folder containing the X4 Foundations save files.
 
 You can also review the backup settings. For now the most important setting is the "Backup Frequency (sec)" setting which controls how often (in seconds) x4SaveManager will check for any X4 save files which have not been backed up yet:
 
@@ -41,9 +41,9 @@ Simply clicking on the playthrough will select that playthrough. Notice that it 
 
 ![Selected Playthrough](images/4_playthrough_selected.png)
 
-    1. the currently selected playthrough
-    2. all backups will be listed here
-    3. the notes for the currently selected playthrough will be displayed here  
+1. the currently selected playthrough
+2. all backups will be listed here
+3. the notes for the currently selected playthrough will be displayed here  
 
 *You must create at least one playthrough, and have a playthrough selected before you can backup any x4 saves.*
 
@@ -57,33 +57,34 @@ Once you start the backup process, the main application screen will change to th
 
 ![Backup Window](images/5_backup_screen.png)
 
-    1. Countdown bar. 
-        - when the countdown hits 0 the next backup cycle will start
+1. Countdown bar. 
+    - when the countdown hits 0 the next backup cycle will start
 
-    2. Set the flag for the next backup
-       - think of the flag as an importance marker. Backups that are flagged will never be deleted by x4SaveManager
+2. Set the flag for the next backup
+    - think of the flag as an importance marker. Backups that are flagged will never be deleted by x4SaveManager
 
-    3. A note for the next backup. 
-        - This can be anything you want to remind yourself of what was happening at the time the save was taken
+3. A note for the next backup. 
+    - This can be anything you want to remind yourself of what was happening at the time the save was taken
 
-    4. the branch to associate with this backup. 
-        - A playthrough can have an unlimited amount of branches. You can simply type the name of a new branch if you need to create a new one, or select an existing branch. All playthroughs have 1 branch by default called "1 - main"
+4. the branch to associate with this backup. 
+    - A playthrough can have an unlimited amount of branches. You can simply type the name of a new branch if you need to create a new one, or select an existing branch. All playthroughs have 1 branch by default called "1 - main"
 
-    5. details about the backups that are in progress, or backups that have happened during the current backup session are displayed here.
+5. details about the backups that are in progress, or backups that have happened during the current backup session are displayed here.
 
 When x4SaveManager has found a new save file to backup, the progress will be displayed in the backup window:
 
 ![Backup In Progress](images/5_backup_in_progress.png)
 
-    1. details about the X4 save that is being backed up
-    2. the status bar is updated to reflect that a backup is now in progress
+1. details about the X4 save that is being backed up
+2. the status bar is updated to reflect that a backup is now in progress
+
 ### First Backup Run
 The first time x4SaveManager runs, it will create a backup for all the save files that are in the X4 Foundations saves folder and display the results while the countdown waits for the next backup loop:
 
 ![initial backup complete](images/5_initial_backups_completed.png)
 
-    1. details of all backups that have been taken so far during this backup session
-    2. status bar updated to reflect that x4SaveManager is waiting for the next backup loop to check for new save files.
+1. details of all backups that have been taken so far during this backup session
+2. status bar updated to reflect that x4SaveManager is waiting for the next backup loop to check for new save files.
 
 *Note: All Backups will be associated with the currenlty selected playthrough. You can move backups between playthroughs, and edit the backup details once the backup process is stopped*
 
@@ -104,18 +105,18 @@ After you stop the backup process, the main window will update and display the b
 
 ![backup right click](images/6_backup_right_click.png)
 
-    - edit: opens the edit backup window. You must only have a single backup selected for this action to work.
+- edit: opens the edit backup window. You must only have a single backup selected for this action to work.
 
-    - Set Flag: Sets the flag on all selected backups
-    Unset Flag: Removes the flag on all selected backups
+- Set Flag: Sets the flag on all selected backups
+Unset Flag: Removes the flag on all selected backups
 
-    - Mark for Deletion: marks all selected backups for deletion. backups that are marked for deletion are only visible in the __RECYCLE BIN__.
-    - Unmark for Deletion: removes the deletion mark on selected backups. When you remove the deleted mark, the backups will be visible in the appropriate playthrough.
+- Mark for Deletion: marks all selected backups for deletion. backups that are marked for deletion are only visible in the __RECYCLE BIN__.
+- Unmark for Deletion: removes the deletion mark on selected backups. When you remove the deleted mark, the backups will be visible in the appropriate playthrough.
 
-    - Display Branch: display a specific branch, or all branches for the currently selected playthrough
-    - Set Branch: Sets the branch on all currently selected backups
+- Display Branch: display a specific branch, or all branches for the currently selected playthrough
+- Set Branch: Sets the branch on all currently selected backups
 
-    - Restore Selected Backup to X4 Slot: Only works with a single selected backup. Restores the currently selected backup to the specified X4 save slot.
+- Restore Selected Backup to X4 Slot: Only works with a single selected backup. Restores the currently selected backup to the specified X4 save slot.
 
 After the first run, you will have all backups associated with a single playthrough. From here you can create more playthroughs, and then simply move the appropriate backups to a different playthrough using the right-click action menu. Use Ctrl or Shift to select multiple playthroughs, and then right click -> Move to Playthrough to move all currently selected backups to the new playthrough.
 
@@ -181,8 +182,8 @@ This will open the Save to Backup mapping window:
 
 ![save to backup mapping window](images/7_x4save_backup_mapping_window.png)
 
-    - it may take a few seconds to perform the save to backup mapping.
-    - this is useful to see if there are any X4 saves that haven't been backed up yet and also show you which backup is currenlty in which X4 save slot, so you can decide which slots to safely overwrite when restoring backups to X4 save slots.
+- it may take a few seconds to perform the save to backup mapping.
+- this is useful to see if there are any X4 saves that haven't been backed up yet and also show you which backup is currenlty in which X4 save slot, so you can decide which slots to safely overwrite when restoring backups to X4 save slots.
 
 That covers the basic features of x4SaveManager. If you need any more details on a specific feature, see the appropriate section in the main documentation 
 
