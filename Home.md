@@ -1,4 +1,4 @@
-# X4SaveManager Documentation
+This is the main x4SaveManager documentation site
 
 Documentation updated to version v1.0_beta.7
 
