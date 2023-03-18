@@ -10,12 +10,10 @@ After you have read the Quick Start, feel free to read any of the below sections
 
 ## Compatible Operating Systems
 
-While x4SaveManager has been written with OS compatibility in mind, at this point it has only been tested on:
+While x4SaveManager has been written with OS compatibility in mind, at this point it has only been built for and tested on:
 
 * Windows 10
 * Windows 11
-
-Mac and Linux compatible modules and file system operations are used, so it should work cross platform, but as they have not been tested bugs will most like be encoutered on these systems.
 
 ## Contents
 
