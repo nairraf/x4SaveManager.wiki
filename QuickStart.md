@@ -1,6 +1,6 @@
 # x4SaveManager Quick Start
 
-[Back to Documentation Contents](wiki#contents)
+[Back to Documentation Contents](#contents)
 
 1. download the latest release from [Releases](https://github.com/nairraf/x4SaveManager/releases)
 2. Unzip into a folder anywhere on your computer
@@ -186,4 +186,4 @@ This will open the Save to Backup mapping window:
 
 That covers the basic features of x4SaveManager. If you need any more details on a specific feature, see the appropriate section in the main documentation 
 
-[Back to Documentation Contents](wiki#contents)
+[Back to Documentation Contents](#contents)
