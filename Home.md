@@ -21,7 +21,7 @@ While x4SaveManager has been written with OS compatibility in mind, at this poin
   * [Installing](Application_Management#installation)
   * [Updating](Application_Management#updating)
   * [Uninstalling](Application_Management#uninstallation)
-* Configuration
+* [Configuration](Configuration)
 * Playthroughs
 * The Backup Process
 * Restoring Backups

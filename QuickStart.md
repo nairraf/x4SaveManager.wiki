@@ -16,7 +16,7 @@ x4SaveManager will start up with default settings, attempting to auto-configure 
 
 ![Main Application Window](v1/images/1_initial_window.png)
 
-*Notice that there is a special playthrough that already exists called "__RECYCLE BIN__". You can read more about this in the [Backup Management](BackupManagement.md) section*
+*Notice that there is a special playthrough that already exists called "__RECYCLE BIN__". You can read more about this in the [Backup Management](Backup_Management.md) section*
 
 ## Settings
 Double check the settings by clicking on Edit -> Settings
@@ -29,7 +29,7 @@ You can also review the backup settings. For now the most important setting is t
 
 ![Backup Settings](v1/images/3_backup_settings.png)
 
-*You can ignore all "Backup Pruning/Deletion" settings for now. You can read more about this in [Backup Management](BackupManagement.md)**
+*You can ignore all "Backup Pruning/Deletion" settings for now. You can read more about this in [Backup Management](Backup_Management.md)**
 
 ## Playthroughs
 Create a playthrough by clicking on File -> Create Playthrough, or by typing a name in the "Create Playthrough" section of the main page and clicking on the "Create" button. This will open the "Create Playthough" window to allow you to confirm the name, and add any comments/notes to associate to that playthrough:
