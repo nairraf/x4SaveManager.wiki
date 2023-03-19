@@ -129,9 +129,9 @@ Now you can easily see all the backups per playthrough as you select the differe
 
 ### Editing a backup
 
-Double clicking on a specific back, or right clicking the selected backup and choosing edit will open up the edit backup window. You can use this window to edit the details for a specific backup:
+Double clicking on a specific backup, or right clicking the selected backup and choosing edit will open up the edit backup window. You can use this window to edit the details for a specific backup:
 
-![edit backup](images/6_edit_backup.png)
+![edit backup](v1/images/6_edit_backup.png)
     
 1. view/change the playthrough that this backup is associated with
 2. view/change the branch this backup should be associated with
@@ -144,7 +144,7 @@ Double clicking on a specific back, or right clicking the selected backup and ch
 5. edit the notes for this backup
 6. save your modifications.
 
-use the close or button, or the "X" in the top right to close the backup window.
+use the close button, or the "X" in the top right to close the backup window.
 
 ### Restoring a backup
 

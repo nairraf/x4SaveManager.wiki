@@ -18,15 +18,12 @@ While x4SaveManager has been written with OS compatibility in mind, at this poin
 ## Contents
 
 * [Application Management](Application_Management)
-  * [Installing](Application_Management#installation)
-  * [Updating](Application_Management#updating)
-  * [Uninstalling](Application_Management#uninstallation)
+  * Covers installation, upgrading, and uninstalling
 * [Configuration](Configuration)
+  * Covers all configuration options
 * [Playthroughs](Playthroughs)
-* The Backup Process
-* Restoring Backups
-* Validating
-* Managing your backups
-  * deleting your backups
-  * pruning your backups
-  * Re-importing backups
+  * Covers creating, editing, and deleting playthroughs
+* [The Backup Process](Backup_Process)
+  * covers the backup loop, and how to start and stop it
+* [Backup Management](Backup_Management)
+  * Covers moving backups between playthroughs, editing and deleting and restoring backups
